@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/actividad3_aplicaciones_red/static/css/main.1f791f0a.css",
+    "main.js": "/actividad3_aplicaciones_red/static/js/main.2a7e1426.js",
+    "static/js/453.b107b562.chunk.js": "/actividad3_aplicaciones_red/static/js/453.b107b562.chunk.js",
+    "static/media/gasolineras.png": "/actividad3_aplicaciones_red/static/media/gasolineras.b58cc610e943b9ff6f6b.png",
+    "index.html": "/actividad3_aplicaciones_red/index.html",
+    "main.1f791f0a.css.map": "/actividad3_aplicaciones_red/static/css/main.1f791f0a.css.map",
+    "main.2a7e1426.js.map": "/actividad3_aplicaciones_red/static/js/main.2a7e1426.js.map",
+    "453.b107b562.chunk.js.map": "/actividad3_aplicaciones_red/static/js/453.b107b562.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1f791f0a.css",
+    "static/js/main.2a7e1426.js"
+  ]
+}
