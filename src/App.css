@@ -1,0 +1,179 @@
+./* App.css – Estilos generales para la aplicación de Gasolineras España */
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #0f7cea;
+  margin: 0;
+  color: #000000;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+h1, h2, h3, h4 {
+  color: #23be7b;
+}
+
+/* Loader y errores */
+.loading {
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: 600;
+  padding: 2rem;
+}
+
+.error {
+  color: #b90707;
+  background-color: #ffffff;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  text-align: center;
+}
+
+/* Tarjetas y paneles */
+section {
+  background-color: #2359be;
+  border-radius: 2rem;
+  padding: 0.50rem;
+  box-shadow: 0 1px 2px rgba(6, 6, 6, 0.05);
+  margin-bottom: 1.5rem;
+  margin-right: 1rem;
+  
+}
+
+section h2 {
+  font-size: 1.9rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.data-item {
+  border: 1px solid #90a9dc;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  transition: background-color 0.2s ease;
+}
+
+.data-item:hover {
+  background-color: #4f65d2;
+}
+
+.data-item h2 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.data-item p {
+  font-size: 0.9rem;
+  color: #374151;
+}
+
+/* Botones */
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 1rem;
+  padding: 0.1rem 0.5rem;
+  transition: background-color 0.2s ease, color 0.2s ease;
+  align-self: left;
+  margin: 0.6rem;
+
+}
+
+button:hover {
+  opacity: 0.5;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+.btn-secondary {
+  background-color: #e5e7eb;
+  color: #111827;
+}
+
+.btn-danger {
+  background-color: #dc2626;
+  color: #fff;
+}
+
+/* Inputs y selects casillas */
+input[type="text"],
+input[type="number"],
+select {
+  width: 15%;
+  padding: 0.5rem;
+  border: 2px solid #063171;
+  border-radius: 0.5rem;
+  font-size: 0.9rem;
+  color: #111827;
+  background-color: #fff;
+  align-items: center;
+  margin-bottom: 1rem;
+  ;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 1px #2563eb;
+}
+
+/* Etiquetas tipo chip */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  background-color: #fdfdfd;
+  border: 1px solid #ffffff;
+  color: #374151;
+  padding: 0.25rem 0.5rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  margin-right: 0.25rem;
+}
+
+/* Footer */
+footer {
+  font-size: 0.8rem;
+  color: #6b7280;
+  text-align: center;
+  padding: 1rem 0;
+}
+
+header {
+  background-color: #be8823;
+  
+}
+
+img{
+  height: 300px;
+  width: 1500px ;
+  margin-left: .5%;
+  padding: 0.rem;
+}
+
+h1{
+  text-align: center ;
+}
+
+p{
+  color: rgb(4, 112, 22);
+  margin-left: 3%;
+}
+
+a{
+  color: rgb(51, 236, 88);
+}
+
